@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta name="robots" content="noindex" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <title>Down the Line</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;700;800;900&display=swap" rel="stylesheet" />
+    <script type="module" crossorigin src="./assets/index-lftPUaEU.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-DEcRZdBt.css">
+  </head>
+  <body>
+    <div id="app"></div>
+    <div id="ui">
+      <div id="hud" class="card hidden">
+        <div id="waitRow" class="wait-row">
+          <span class="label">Wait</span>
+          <span id="wait" class="wait">10,000,000</span>
+          <span id="waitUnit" class="wait-unit">years</span>
+        </div>
+        <div class="stats">
+          <span class="stat" title="People standing in line"><span class="dot people"></span><b id="queue">0</b></span>
+          <span id="crowd" class="stat crowd hidden" title="People pushing outside the line"></span>
+          <span class="stat" title="Money"><span class="dot money"></span><b id="money">$0</b></span>
+          <span class="stat" title="Average happiness"><span id="happyDot" class="dot happy-dot"></span><b id="happyVal">70</b></span>
+          <span id="scienceStat" class="stat hidden" title="Science"><span class="dot science"></span><b id="science">0</b></span>
+        </div>
+        <div id="doorLabel" class="door-label"></div>
+      </div>
+
+      <div id="topRight" class="hidden">
+        <div class="speed card">
+          <button data-speed="1" class="on">×1</button>
+          <button data-speed="5">×5</button>
+          <button data-speed="20">×20</button>
+        </div>
+        <button id="mute" class="card icon-btn" title="Mute">♪</button>
+      </div>
+
+      <div id="toasts"></div>
+      <div id="caption"></div>
+      <div id="floats"></div>
+      <div id="bubbles"></div>
+
+      <div id="bottom" class="hidden">
+        <div id="modeBar" class="card hidden">
+          <span id="modeText"></span>
+          <button id="doneBtn" class="pill primary">Done</button>
+        </div>
+        <div id="spawnWrap">
+          <button id="spawn" title="Hold to bring someone (or hold Space)">
+            <span id="spawnFill"></span>
+            <span class="spawn-icon"></span>
+          </button>
+        </div>
+        <div id="tray" class="card hidden"></div>
+        <div id="toolbar" class="card">
+          <div id="tabs"></div>
+          <div class="tool-sep"></div>
+          <button id="demolishBtn" class="tool" title="Demolish (X)">
+            <span class="tool-icon demolish"></span><span class="tool-label">Demolish</span>
+          </button>
+        </div>
+      </div>
+
+      <div id="planBar" class="hidden">
+        <button id="planRotate" class="plan-btn" title="Rotate (R or right-click)">⟳</button>
+        <button id="constructBtn" class="construct">Construct</button>
+        <button id="planCancel" class="plan-btn" title="Cancel (Esc)">×</button>
+      </div>
+      <div id="panel" class="card hidden"></div>
+      <div id="dragGhost" class="hidden"><img alt="" /></div>
+      <div id="tooltip" class="card hidden"></div>
+
+      <div id="title" class="overlay">
+        <div class="title-inner">
+          <div class="title-door"></div>
+          <h1>Down the Line</h1>
+          <p class="sub">Build the longest queue in the world.</p>
+          <div class="title-buttons">
+            <button id="playBtn" class="big">Play</button>
+          </div>
+        </div>
+      </div>
+
+      <div id="bonus" class="overlay hidden">
+        <div class="bonus-inner">
+          <h2 id="bonusTitle">Door 2</h2>
+          <p class="sub">Choose a permanent bonus.</p>
+          <div id="bonusCards"></div>
+        </div>
+      </div>
+
+      <div id="fade" class="hidden"></div>
+    </div>
+  </body>
+</html>
